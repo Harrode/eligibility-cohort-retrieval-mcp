@@ -1,12 +1,13 @@
 ---
 title: Eligibility Cohort Retrieval MCP
+emoji: 🩺
 colorFrom: blue
 colorTo: green
 sdk: docker
 app_port: 7860
 pinned: false
 license: mit
-short_description: Synthetic multi-source medical eligibility cohort retrieval MCP for inclusion/exclusion screening.
+short_description: Synthetic eligibility retrieval MCP
 tags:
   - mcp
   - medical-ai
