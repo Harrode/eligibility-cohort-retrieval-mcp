@@ -46,7 +46,7 @@ GitHub is for source code, reproducibility, and review.
 The xskills MCP manager needs a running public HTTP endpoint, for example:
 
 ```text
-https://<hf-user>-eligibility-cohort-retrieval-mcp.hf.space/mcp
+https://haoaoaoao-eligibility-cohort-retrieval-mcp.hf.space/mcp
 ```
 
 Do not paste the GitHub repository URL into the MCP connection field unless the platform explicitly provides a GitHub import feature.
@@ -112,26 +112,26 @@ Create a new Hugging Face Space with SDK `Docker`, then upload this repository. 
 The public MCP URL should look like:
 
 ```text
-https://<hf-user>-eligibility-cohort-retrieval-mcp.hf.space/mcp
+https://haoaoaoao-eligibility-cohort-retrieval-mcp.hf.space/mcp
 ```
 
 Health check:
 
 ```bash
-curl https://<hf-user>-eligibility-cohort-retrieval-mcp.hf.space/health
+curl https://haoaoaoao-eligibility-cohort-retrieval-mcp.hf.space/health
 ```
 
 Remote smoke test:
 
 ```bash
-MCP_URL=https://<hf-user>-eligibility-cohort-retrieval-mcp.hf.space/mcp npm test
+MCP_URL=https://haoaoaoao-eligibility-cohort-retrieval-mcp.hf.space/mcp npm test
 ```
 
 ## xskills Platform Registration
 
 - 标识名: `eligibility_cohort_retrieval_mcp`
 - 显示名称: `智能纳排检索MCP`
-- 连接地址: `https://<hf-user>-eligibility-cohort-retrieval-mcp.hf.space/mcp`
+- 连接地址: `https://haoaoaoao-eligibility-cohort-retrieval-mcp.hf.space/mcp`
 - 协议类型: `streamableHTTP`
 - 请求头: empty unless your deployment requires auth
 - 标签: `数据治理,纳排检索,时序查询,否定查询,文本查询,CSV,JSONL,XML,合成数据`

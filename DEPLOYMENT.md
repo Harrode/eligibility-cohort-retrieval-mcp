@@ -9,13 +9,13 @@ http://127.0.0.1:8787/mcp
 Deploy this service to a public HTTPS host, then update the platform MCP connection address to:
 
 ```text
-https://<your-public-domain>/mcp
+https://haoaoaoao-eligibility-cohort-retrieval-mcp.hf.space/mcp
 ```
 
 If you do not have a domain, use a Hugging Face Docker Space:
 
 ```text
-https://<hf-user>-eligibility-cohort-retrieval-mcp.hf.space/mcp
+https://haoaoaoao-eligibility-cohort-retrieval-mcp.hf.space/mcp
 ```
 
 GitHub can host the source code, but it does not run the MCP service by itself. In the xskills MCP manager, use the Hugging Face `/mcp` URL as the connection address and use the GitHub URL only as project evidence in the PPT.
@@ -24,7 +24,7 @@ GitHub can host the source code, but it does not run the MCP service by itself. 
 
 - 标识名: `eligibility_cohort_retrieval_mcp`
 - 显示名称: `智能纳排检索MCP`
-- 连接地址: `https://<hf-user>-eligibility-cohort-retrieval-mcp.hf.space/mcp`
+- 连接地址: `https://haoaoaoao-eligibility-cohort-retrieval-mcp.hf.space/mcp`
 - 协议类型: `streamableHTTP`
 - 请求头: empty unless your deployment requires auth
 - 标签: `数据治理,纳排检索,时序查询,否定查询,文本查询,CSV,JSONL,XML,合成数据`
@@ -55,7 +55,7 @@ curl http://127.0.0.1:7860/health
 After deployment:
 
 ```bash
-MCP_URL=https://<hf-user>-eligibility-cohort-retrieval-mcp.hf.space/mcp npm test
+MCP_URL=https://haoaoaoao-eligibility-cohort-retrieval-mcp.hf.space/mcp npm test
 ```
 
 Expected:

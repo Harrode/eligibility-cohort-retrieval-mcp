@@ -22,25 +22,25 @@ This project can run without a custom domain by using a Hugging Face Docker Spac
 Space page:
 
 ```text
-https://huggingface.co/spaces/<hf-user>/eligibility-cohort-retrieval-mcp
+https://huggingface.co/spaces/Haoaoaoao/eligibility-cohort-retrieval-mcp
 ```
 
 MCP endpoint for xskills:
 
 ```text
-https://<hf-user>-eligibility-cohort-retrieval-mcp.hf.space/mcp
+https://haoaoaoao-eligibility-cohort-retrieval-mcp.hf.space/mcp
 ```
 
 Health endpoint:
 
 ```text
-https://<hf-user>-eligibility-cohort-retrieval-mcp.hf.space/health
+https://haoaoaoao-eligibility-cohort-retrieval-mcp.hf.space/health
 ```
 
 ## Verify
 
 ```bash
-MCP_URL=https://<hf-user>-eligibility-cohort-retrieval-mcp.hf.space/mcp npm test
+MCP_URL=https://haoaoaoao-eligibility-cohort-retrieval-mcp.hf.space/mcp npm test
 ```
 
 Expected status:

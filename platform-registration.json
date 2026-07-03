@@ -3,8 +3,9 @@
   "display_name": "智能纳排检索MCP",
   "transport": "streamableHTTP",
   "endpoint_path": "/mcp",
-  "connection_url_template": "https://<hf-user>-<space-name>.hf.space/mcp",
-  "source_repository_url_template": "https://github.com/<github-user>/eligibility-cohort-retrieval-mcp",
+  "connection_url": "https://haoaoaoao-eligibility-cohort-retrieval-mcp.hf.space/mcp",
+  "space_url": "https://huggingface.co/spaces/Haoaoaoao/eligibility-cohort-retrieval-mcp",
+  "source_repository_url": "https://github.com/Harrode/eligibility-cohort-retrieval-mcp",
   "tags": "数据治理,纳排检索,时序查询,否定查询,文本查询,CSV,JSONL,XML,合成数据",
   "description": "面向合成多源医疗数据的自然语言纳排检索 MCP，支持时序、否定、文本、复合、数值和缺失复核验证；不含真实患者数据。",
   "tools": [
