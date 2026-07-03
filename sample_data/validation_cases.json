@@ -1,0 +1,122 @@
+[
+  {
+    "case_id": "CASE-01",
+    "category": "复合查询 / 主任务",
+    "query": "最近一个月糖尿病的男性患者年纪在30岁以上的没有冠心病且没有使用过胰岛素的患者",
+    "expected_json": {
+      "diagnoses": ["糖尿病", "2型糖尿病", "T2DM"],
+      "gender": "male",
+      "age_min": 30,
+      "time_window": "最近1个月",
+      "diagnoses_excluded": ["冠心病", "心肌梗死", "CAD"],
+      "medications_excluded": ["胰岛素", "insulin"]
+    },
+    "expected_included_ids": "SYN-P001;SYN-P009;SYN-P010;SYN-P012;SYN-P013;SYN-P014;SYN-P015;SYN-P019;SYN-P021;SYN-P025;SYN-P026;SYN-P032;SYN-P043;SYN-P056;SYN-P068;SYN-P069",
+    "expected_review_ids": "SYN-P007;SYN-P017;SYN-P020",
+    "expected_counts": { "included": 16, "excluded": 61, "needs_review": 3 },
+    "purpose": "主任务：长句、时序、否定、同义词、用药史与待复核分流"
+  },
+  {
+    "case_id": "CASE-02",
+    "category": "时序查询",
+    "query": "最近7天内就诊的糖尿病患者，排除使用过胰岛素者。",
+    "expected_json": {
+      "diagnoses": ["糖尿病", "2型糖尿病", "T2DM", "1型糖尿病"],
+      "visit_date_gte": "today - 7 days",
+      "medications_excluded": ["胰岛素", "insulin"]
+    },
+    "expected_included_ids": "SYN-P001;SYN-P005;SYN-P010;SYN-P015;SYN-P019;SYN-P032;SYN-P036;SYN-P040;SYN-P043",
+    "expected_review_ids": "",
+    "expected_counts": { "included": 9, "excluded": 71, "needs_review": 0 },
+    "purpose": "验证相对时间窗解析、日期基准和用药排除"
+  },
+  {
+    "case_id": "CASE-03",
+    "category": "否定查询",
+    "query": "糖尿病男性患者中，查找病历明确否认冠心病、未见冠心病证据或冠心病已排除，且未使用胰岛素的人。",
+    "expected_json": {
+      "diagnoses": ["糖尿病", "2型糖尿病", "T2DM"],
+      "gender": "male",
+      "negation_evidence_required": ["否认冠心病", "未见冠心病", "冠心病已排除", "no evidence of coronary artery disease"],
+      "medications_excluded": ["胰岛素", "insulin"],
+      "needs_review_rules": ["疑似冠心病", "用药信息缺失"]
+    },
+    "expected_included_ids": "SYN-P001;SYN-P006;SYN-P009;SYN-P010;SYN-P012;SYN-P013;SYN-P014;SYN-P015;SYN-P019;SYN-P021;SYN-P025;SYN-P026;SYN-P032;SYN-P041;SYN-P043;SYN-P056;SYN-P068;SYN-P069",
+    "expected_review_ids": "SYN-P007;SYN-P017;SYN-P020",
+    "expected_counts": { "included": 18, "excluded": 59, "needs_review": 3 },
+    "purpose": "验证否定词、家族史误伤防护、疑似表达和缺失字段分流"
+  },
+  {
+    "case_id": "CASE-04",
+    "category": "文本查询",
+    "query": "从原始病历文本中查找英文写法 T2DM，且出现 no evidence of coronary artery disease，同时未出现 insulin 用药的患者。",
+    "expected_json": {
+      "raw_text_required": ["T2DM", "no evidence of coronary artery disease"],
+      "raw_text_excluded": ["insulin"]
+    },
+    "expected_included_ids": "SYN-P019",
+    "expected_review_ids": "",
+    "expected_counts": { "included": 1, "excluded": 79, "needs_review": 0 },
+    "purpose": "验证 JSONL/TXT 原始文本召回、中英文混合和英文否定表达"
+  },
+  {
+    "case_id": "CASE-05",
+    "category": "复合 OR 查询",
+    "query": "查找有冠心病或心肌梗死病史，且正在使用阿司匹林的患者。",
+    "expected_json": {
+      "diagnoses_any": ["冠心病", "心肌梗死"],
+      "medications": ["阿司匹林"]
+    },
+    "expected_included_ids": "SYN-P002;SYN-P016",
+    "expected_review_ids": "",
+    "expected_counts": { "included": 2, "excluded": 78, "needs_review": 0 },
+    "purpose": "验证 OR 逻辑和药物纳入，不把两个诊断误做 AND"
+  },
+  {
+    "case_id": "CASE-06",
+    "category": "数值检验 + 文本排除",
+    "query": "筛选18到65岁2型糖尿病患者，糖化血红蛋白大于等于7%，排除严重肾功能不全。",
+    "expected_json": {
+      "age_min": 18,
+      "age_max": 65,
+      "diagnoses": ["2型糖尿病", "T2DM"],
+      "lab_tests": [{ "test": "HbA1c", "op": ">=", "value": 7, "unit": "%" }],
+      "exclusion_rule": "creatinine_umol_l >= 160 or chronic kidney disease text evidence"
+    },
+    "expected_included_ids": "SYN-P001;SYN-P002;SYN-P007;SYN-P012;SYN-P014;SYN-P015;SYN-P017;SYN-P018;SYN-P019;SYN-P020;SYN-P024;SYN-P031;SYN-P033;SYN-P059;SYN-P066;SYN-P074",
+    "expected_review_ids": "",
+    "expected_counts": { "included": 16, "excluded": 64, "needs_review": 0 },
+    "purpose": "验证结构化检验、年龄范围和文本/数值联合排除"
+  },
+  {
+    "case_id": "CASE-07",
+    "category": "操作事件时序",
+    "query": "纳入近6个月做过PCI的患者，排除近3个月发生消化道出血者。",
+    "expected_json": {
+      "procedures": ["PCI"],
+      "procedure_time_window": "近6个月",
+      "conditions_excluded": ["消化道出血"],
+      "exclusion_time_window": "近3个月"
+    },
+    "expected_included_ids": "SYN-P002;SYN-P016;SYN-P023;SYN-P051;SYN-P059;SYN-P064",
+    "expected_review_ids": "",
+    "expected_counts": { "included": 6, "excluded": 74, "needs_review": 0 },
+    "purpose": "验证手术/操作字段和排除事件时间窗"
+  },
+  {
+    "case_id": "CASE-08",
+    "category": "单位换算 + 缺失复核",
+    "query": "女性，年龄大于50岁，无恶性肿瘤史，肌酐小于1.5 mg/dL。",
+    "expected_json": {
+      "gender": "female",
+      "age_gt": 50,
+      "lab_tests": [{ "test": "creatinine", "op": "<", "value": 1.5, "unit": "mg/dL", "converted_umol_l": 132.6 }],
+      "conditions_excluded": ["恶性肿瘤史"],
+      "needs_review_rules": ["合成数据缺少恶性肿瘤史专门字段，符合数值条件者进入人工复核"]
+    },
+    "expected_included_ids": "",
+    "expected_review_ids": "SYN-P005;SYN-P042;SYN-P053;SYN-P054;SYN-P063;SYN-P067;SYN-P075;SYN-P077;SYN-P079;SYN-P080",
+    "expected_counts": { "included": 0, "excluded": 70, "needs_review": 10 },
+    "purpose": "验证单位换算、缺失字段不硬判和 needs_review 治理边界"
+  }
+]

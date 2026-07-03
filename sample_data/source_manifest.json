@@ -1,0 +1,85 @@
+{
+  "dataset_name": "synthetic_heterogeneous_medical_sources",
+  "privacy": "synthetic_only_no_real_patient_data",
+  "case_id": "CASE-01",
+  "files": [
+    {
+      "path": "references/synthetic_patients.csv",
+      "source_system": "HIS_SYN",
+      "format": "csv",
+      "role": "structured_patient_index",
+      "key_fields": [
+        "patient_id",
+        "age",
+        "gender",
+        "visit_date",
+        "department"
+      ]
+    },
+    {
+      "path": "references/synthetic_labs.csv",
+      "source_system": "LIS_SYN",
+      "format": "csv",
+      "role": "laboratory_observations",
+      "key_fields": [
+        "patient_id",
+        "specimen_date",
+        "test_code",
+        "value",
+        "unit"
+      ]
+    },
+    {
+      "path": "references/synthetic_medical_records.jsonl",
+      "source_system": "EMR_JSONL_SYN",
+      "format": "jsonl",
+      "role": "raw_note_plus_structured_fields",
+      "key_fields": [
+        "patient_id",
+        "raw_text",
+        "structured.diagnoses",
+        "structured.medications"
+      ]
+    },
+    {
+      "path": "references/synthetic_clinical_documents.xml",
+      "source_system": "CDA_XML_SYN",
+      "format": "xml",
+      "role": "clinical_document_exchange",
+      "key_fields": [
+        "patient.id",
+        "problemList",
+        "pastHistory",
+        "medicationStatement"
+      ]
+    },
+    {
+      "path": "references/synthetic_progress_notes.txt",
+      "source_system": "EMR_TEXT_SYN",
+      "format": "txt",
+      "role": "plain_text_progress_notes",
+      "key_fields": [
+        "record_id",
+        "diagnosis_text",
+        "history_text",
+        "medication_text"
+      ]
+    }
+  ],
+  "entity_resolution": {
+    "primary_key": "patient_id",
+    "join_strategy": "patient_id exact match across synthetic sources",
+    "date_basis": {
+      "today": "2026-07-02",
+      "cutoff": "2026-06-02"
+    }
+  },
+  "recommended_mcp_flow": [
+    "use jz_mcp to parse each source by format",
+    "normalize all sources to canonical patient evidence records",
+    "join by patient_id",
+    "apply inclusion filters",
+    "apply exclusion filters",
+    "route uncertain records to needs_review"
+  ]
+}

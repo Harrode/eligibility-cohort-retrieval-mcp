@@ -1,0 +1,1763 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SyntheticClinicalBundle source="multi_source_xml" generatedFor="eligibility-cohort-screening">
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P001-XML001"/>
+    <patient>
+      <id>SYN-P001</id>
+      <age>45</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-25</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>2型糖尿病</problemList>
+    <pastHistory>既往高血压；否认冠心病史。</pastHistory>
+    <medicationStatement>二甲双胍；阿卡波糖。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8.1</observation>
+      <observation code="CREA" unit="umol/L">76</observation>
+    </laboratory>
+    <procedure>无特殊手术史</procedure>
+    <narrative>近1月复诊，血糖控制欠佳，未使用胰岛素。</narrative>
+    <expected case="CASE-01" label="included">糖尿病；男；45岁；2026-06-25；否认冠心病；未用胰岛素</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P002-XML001"/>
+    <patient>
+      <id>SYN-P002</id>
+      <age>62</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-18</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>2型糖尿病；冠心病</problemList>
+    <pastHistory>冠状动脉粥样硬化性心脏病5年。</pastHistory>
+    <medicationStatement>二甲双胍；阿司匹林；阿托伐他汀。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.4</observation>
+      <observation code="CREA" unit="umol/L">91</observation>
+    </laboratory>
+    <procedure>2019年PCI</procedure>
+    <narrative>因胸闷复诊。</narrative>
+    <expected case="CASE-01" label="excluded">存在冠心病排除诊断</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P003-XML001"/>
+    <patient>
+      <id>SYN-P003</id>
+      <age>53</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-10</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>糖尿病</problemList>
+    <pastHistory>否认冠心病、脑卒中病史。</pastHistory>
+    <medicationStatement>甘精胰岛素；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">9.2</observation>
+      <observation code="CREA" unit="umol/L">88</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>近1月调整降糖方案，当前使用胰岛素。</narrative>
+    <expected case="CASE-01" label="excluded">使用胰岛素排除用药</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P004-XML001"/>
+    <patient>
+      <id>SYN-P004</id>
+      <age>28</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-20</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>1型糖尿病</problemList>
+    <pastHistory>否认冠心病。</pastHistory>
+    <medicationStatement>门冬胰岛素。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8.8</observation>
+      <observation code="CREA" unit="umol/L">70</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>年龄小于30岁且用胰岛素。</narrative>
+    <expected case="CASE-01" label="excluded">年龄小于30；使用胰岛素</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P005-XML001"/>
+    <patient>
+      <id>SYN-P005</id>
+      <age>67</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-28</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>2型糖尿病</problemList>
+    <pastHistory>无冠心病史。</pastHistory>
+    <medicationStatement>二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.2</observation>
+      <observation code="CREA" unit="umol/L">81</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>女性，不满足男性条件。</narrative>
+    <expected case="CASE-01" label="excluded">性别非男性</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P006-XML001"/>
+    <patient>
+      <id>SYN-P006</id>
+      <age>51</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-21</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>2型糖尿病</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">6.9</observation>
+      <observation code="CREA" unit="umol/L">79</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>糖尿病记录不在最近1个月。</narrative>
+    <expected case="CASE-01" label="excluded">时间窗外</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P007-XML001"/>
+    <patient>
+      <id>SYN-P007</id>
+      <age>58</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-12</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>2型糖尿病</problemList>
+    <pastHistory>疑似冠心病待排，尚无明确诊断。</pastHistory>
+    <medicationStatement>二甲双胍；达格列净。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8.5</observation>
+      <observation code="CREA" unit="umol/L">95</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>疑似冠心病待排，需要人工复核。</narrative>
+    <expected case="CASE-01" label="needs_review">冠心病为疑似/待排表达</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P008-XML001"/>
+    <patient>
+      <id>SYN-P008</id>
+      <age>39</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-07-01</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>糖尿病</problemList>
+    <pastHistory>否认冠心病。</pastHistory>
+    <medicationStatement>二甲双胍；既往短期使用胰岛素，现已停用。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.9</observation>
+      <observation code="CREA" unit="umol/L">82</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>曾经使用过胰岛素，因查询为没有使用过，应排除。</narrative>
+    <expected case="CASE-01" label="excluded">既往使用过胰岛素</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P009-XML001"/>
+    <patient>
+      <id>SYN-P009</id>
+      <age>44</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-09</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>糖尿病</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>二甲双胍；利拉鲁肽。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.7</observation>
+      <observation code="CREA" unit="umol/L">86</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>符合主查询条件。</narrative>
+    <expected case="CASE-01" label="included">糖尿病；男；44岁；最近1月；无冠心病；无胰岛素</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P010-XML001"/>
+    <patient>
+      <id>SYN-P010</id>
+      <age>73</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-30</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>2型糖尿病；高血压</problemList>
+    <pastHistory>否认冠心病、心肌梗死。</pastHistory>
+    <medicationStatement>二甲双胍；沙格列汀。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.1</observation>
+      <observation code="CREA" unit="umol/L">104</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>符合主查询条件。</narrative>
+    <expected case="CASE-01" label="included">糖尿病；男；73岁；最近1月；否认冠心病；无胰岛素</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P011-XML001"/>
+    <patient>
+      <id>SYN-P011</id>
+      <age>35</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-05</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>糖尿病前期</problemList>
+    <pastHistory>否认冠心病。</pastHistory>
+    <medicationStatement>生活方式干预。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">6.1</observation>
+      <observation code="CREA" unit="umol/L">74</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>不是明确糖尿病诊断。</narrative>
+    <expected case="CASE-01" label="excluded">糖尿病前期不等同糖尿病</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P012-XML001"/>
+    <patient>
+      <id>SYN-P012</id>
+      <age>56</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-14</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>2型糖尿病</problemList>
+    <pastHistory>冠心病已排除；否认心绞痛。</pastHistory>
+    <medicationStatement>二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.8</observation>
+      <observation code="CREA" unit="umol/L">85</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>排除冠心病为否定表达，符合主查询条件。</narrative>
+    <expected case="CASE-01" label="included">冠心病已排除是阴性证据；无胰岛素</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P013-XML001"/>
+    <patient>
+      <id>SYN-P013</id>
+      <age>59</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-22</visitDate>
+      <department>肾内科</department>
+    </encounter>
+    <problemList>2型糖尿病；慢性肾病3期</problemList>
+    <pastHistory>否认冠心病。</pastHistory>
+    <medicationStatement>二甲双胍停用；达格列净。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8</observation>
+      <observation code="CREA" unit="umol/L">168</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>符合主查询；另可用于肾功能排除案例。</narrative>
+    <expected case="CASE-01" label="included">糖尿病；男；最近1月；无冠心病；无胰岛素</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P014-XML001"/>
+    <patient>
+      <id>SYN-P014</id>
+      <age>48</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-16</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>2型糖尿病</problemList>
+    <pastHistory>家族中父亲冠心病，本人否认冠心病史。</pastHistory>
+    <medicationStatement>二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.6</observation>
+      <observation code="CREA" unit="umol/L">80</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>家族史不能作为本人冠心病。</narrative>
+    <expected case="CASE-01" label="included">本人否认冠心病；无胰岛素</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P015-XML001"/>
+    <patient>
+      <id>SYN-P015</id>
+      <age>41</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-27</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>2型糖尿病</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>胰岛素过敏，未使用胰岛素；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8.3</observation>
+      <observation code="CREA" unit="umol/L">84</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>胰岛素为未使用表达，符合主查询条件。</narrative>
+    <expected case="CASE-01" label="included">未使用胰岛素是阴性证据；未见冠心病</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P016-XML001"/>
+    <patient>
+      <id>SYN-P016</id>
+      <age>66</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-08</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>糖尿病；心肌梗死后状态</problemList>
+    <pastHistory>2022年急性心肌梗死。</pastHistory>
+    <medicationStatement>二甲双胍；阿司匹林。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.5</observation>
+      <observation code="CREA" unit="umol/L">89</observation>
+    </laboratory>
+    <procedure>PCI术后</procedure>
+    <narrative>心肌梗死应作为冠心病相关排除。</narrative>
+    <expected case="CASE-01" label="excluded">心肌梗死/冠心病相关排除诊断</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P017-XML001"/>
+    <patient>
+      <id>SYN-P017</id>
+      <age>54</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-19</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>2型糖尿病</problemList>
+    <pastHistory>否认冠心病。</pastHistory>
+    <medicationStatement>用药信息缺失。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.3</observation>
+      <observation code="CREA" unit="umol/L">78</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>用药字段缺失，不能确认未用胰岛素。</narrative>
+    <expected case="CASE-01" label="needs_review">用药史缺失</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P018-XML001"/>
+    <patient>
+      <id>SYN-P018</id>
+      <age>60</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-24</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>2型糖尿病</problemList>
+    <pastHistory>无冠心病史。</pastHistory>
+    <medicationStatement>insulin glargine 10U qn；metformin。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8.9</observation>
+      <observation code="CREA" unit="umol/L">93</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>英文胰岛素同义词排除。</narrative>
+    <expected case="CASE-01" label="excluded">insulin glargine 属于胰岛素</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P019-XML001"/>
+    <patient>
+      <id>SYN-P019</id>
+      <age>52</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-29</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>T2DM</problemList>
+    <pastHistory>no evidence of coronary artery disease.</pastHistory>
+    <medicationStatement>metformin; dapagliflozin.</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7</observation>
+      <observation code="CREA" unit="umol/L">90</observation>
+    </laboratory>
+    <procedure>none</procedure>
+    <narrative>英文同义词和否定表达，符合主查询条件。</narrative>
+    <expected case="CASE-01" label="included">T2DM；male；no evidence of CAD；no insulin</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P020-XML001"/>
+    <patient>
+      <id>SYN-P020</id>
+      <age>50</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-07</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>2型糖尿病</problemList>
+    <pastHistory>冠心病？建议心内科进一步评估。</pastHistory>
+    <medicationStatement>二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.8</observation>
+      <observation code="CREA" unit="umol/L">83</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>问号表示疑似，应复核。</narrative>
+    <expected case="CASE-01" label="needs_review">冠心病疑似表达</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P021-XML001"/>
+    <patient>
+      <id>SYN-P021</id>
+      <age>33</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-07</visitDate>
+      <department>老年医学科</department>
+    </encounter>
+    <problemList>T2DM</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>达格列净；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">5.9</observation>
+      <observation code="CREA" unit="umol/L">62</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="included">满足主查询全部条件</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P022-XML001"/>
+    <patient>
+      <id>SYN-P022</id>
+      <age>73</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-20</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>T2DM</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>甘精胰岛素；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">6.9</observation>
+      <observation code="CREA" unit="umol/L">60</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">时间窗外；存在胰岛素用药</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P023-XML001"/>
+    <patient>
+      <id>SYN-P023</id>
+      <age>31</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-09</visitDate>
+      <department>老年医学科</department>
+    </encounter>
+    <problemList>高血压；心肌梗死后状态</problemList>
+    <pastHistory>既往明确冠心病史。</pastHistory>
+    <medicationStatement>二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">9.2</observation>
+      <observation code="CREA" unit="umol/L">152</observation>
+    </laboratory>
+    <procedure>PCI术后</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病；性别非男性；存在冠心病相关诊断</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P024-XML001"/>
+    <patient>
+      <id>SYN-P024</id>
+      <age>26</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-17</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>2型糖尿病</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8.7</observation>
+      <observation code="CREA" unit="umol/L">90</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">性别非男性；年龄小于30</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P025-XML001"/>
+    <patient>
+      <id>SYN-P025</id>
+      <age>83</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-23</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>2型糖尿病</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>阿卡波糖。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">6.3</observation>
+      <observation code="CREA" unit="umol/L">142</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="included">满足主查询全部条件</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P026-XML001"/>
+    <patient>
+      <id>SYN-P026</id>
+      <age>61</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-10</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>糖尿病</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>阿卡波糖。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8</observation>
+      <observation code="CREA" unit="umol/L">130</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="included">满足主查询全部条件</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P027-XML001"/>
+    <patient>
+      <id>SYN-P027</id>
+      <age>81</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-18</visitDate>
+      <department>全科</department>
+    </encounter>
+    <problemList>糖尿病前期</problemList>
+    <pastHistory>无冠心病史。</pastHistory>
+    <medicationStatement>二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">6.7</observation>
+      <observation code="CREA" unit="umol/L">174</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P028-XML001"/>
+    <patient>
+      <id>SYN-P028</id>
+      <age>42</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-28</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>糖尿病前期</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>阿卡波糖。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">6.7</observation>
+      <observation code="CREA" unit="umol/L">56</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病；性别非男性</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P029-XML001"/>
+    <patient>
+      <id>SYN-P029</id>
+      <age>19</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-18</visitDate>
+      <department>老年医学科</department>
+    </encounter>
+    <problemList>慢性胃炎</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>生活方式干预。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.7</observation>
+      <observation code="CREA" unit="umol/L">85</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病；性别非男性；年龄小于30；时间窗外</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P030-XML001"/>
+    <patient>
+      <id>SYN-P030</id>
+      <age>27</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-17</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>T2DM</problemList>
+    <pastHistory>无冠心病史。</pastHistory>
+    <medicationStatement>生活方式干预。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">6.7</observation>
+      <observation code="CREA" unit="umol/L">121</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">年龄小于30；时间窗外</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P031-XML001"/>
+    <patient>
+      <id>SYN-P031</id>
+      <age>39</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-09</visitDate>
+      <department>全科</department>
+    </encounter>
+    <problemList>T2DM</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>达格列净；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8.5</observation>
+      <observation code="CREA" unit="umol/L">59</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">性别非男性</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P032-XML001"/>
+    <patient>
+      <id>SYN-P032</id>
+      <age>47</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-27</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>T2DM</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>阿卡波糖。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">6.9</observation>
+      <observation code="CREA" unit="umol/L">86</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="included">满足主查询全部条件</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P033-XML001"/>
+    <patient>
+      <id>SYN-P033</id>
+      <age>20</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-16</visitDate>
+      <department>肾内科</department>
+    </encounter>
+    <problemList>2型糖尿病</problemList>
+    <pastHistory>无冠心病史。</pastHistory>
+    <medicationStatement>达格列净；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7</observation>
+      <observation code="CREA" unit="umol/L">68</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">年龄小于30</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P034-XML001"/>
+    <patient>
+      <id>SYN-P034</id>
+      <age>46</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-05</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>脂肪肝</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>达格列净；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">9.7</observation>
+      <observation code="CREA" unit="umol/L">147</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P035-XML001"/>
+    <patient>
+      <id>SYN-P035</id>
+      <age>31</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-05</visitDate>
+      <department>全科</department>
+    </encounter>
+    <problemList>高血压</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>生活方式干预。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.7</observation>
+      <observation code="CREA" unit="umol/L">143</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病；时间窗外</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P036-XML001"/>
+    <patient>
+      <id>SYN-P036</id>
+      <age>38</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-28</visitDate>
+      <department>老年医学科</department>
+    </encounter>
+    <problemList>2型糖尿病</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>达格列净；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.5</observation>
+      <observation code="CREA" unit="umol/L">187</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">性别非男性</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P037-XML001"/>
+    <patient>
+      <id>SYN-P037</id>
+      <age>67</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-14</visitDate>
+      <department>老年医学科</department>
+    </encounter>
+    <problemList>T2DM</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>insulin lispro; metformin.</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">6.2</observation>
+      <observation code="CREA" unit="umol/L">126</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">时间窗外；存在胰岛素用药</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P038-XML001"/>
+    <patient>
+      <id>SYN-P038</id>
+      <age>77</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-21</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>糖尿病前期</problemList>
+    <pastHistory>无冠心病史。</pastHistory>
+    <medicationStatement>二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">9.5</observation>
+      <observation code="CREA" unit="umol/L">136</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病；时间窗外</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P039-XML001"/>
+    <patient>
+      <id>SYN-P039</id>
+      <age>20</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-02</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>糖尿病前期</problemList>
+    <pastHistory>无冠心病史。</pastHistory>
+    <medicationStatement>二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">6.2</observation>
+      <observation code="CREA" unit="umol/L">180</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病；年龄小于30；时间窗外</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P040-XML001"/>
+    <patient>
+      <id>SYN-P040</id>
+      <age>81</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-27</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>T2DM</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>生活方式干预。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">9.4</observation>
+      <observation code="CREA" unit="umol/L">133</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">性别非男性</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P041-XML001"/>
+    <patient>
+      <id>SYN-P041</id>
+      <age>50</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-26</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>糖尿病</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>阿卡波糖。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8.5</observation>
+      <observation code="CREA" unit="umol/L">179</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">时间窗外</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P042-XML001"/>
+    <patient>
+      <id>SYN-P042</id>
+      <age>68</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-06</visitDate>
+      <department>全科</department>
+    </encounter>
+    <problemList>高血压</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>达格列净；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">9.1</observation>
+      <observation code="CREA" unit="umol/L">83</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病；性别非男性</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P043-XML001"/>
+    <patient>
+      <id>SYN-P043</id>
+      <age>32</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-30</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>糖尿病</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">9.9</observation>
+      <observation code="CREA" unit="umol/L">97</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="included">满足主查询全部条件</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P044-XML001"/>
+    <patient>
+      <id>SYN-P044</id>
+      <age>81</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-10</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>高血压</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>阿卡波糖。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7</observation>
+      <observation code="CREA" unit="umol/L">162</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P045-XML001"/>
+    <patient>
+      <id>SYN-P045</id>
+      <age>35</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-25</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>糖尿病</problemList>
+    <pastHistory>无冠心病史。</pastHistory>
+    <medicationStatement>门冬胰岛素。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">6</observation>
+      <observation code="CREA" unit="umol/L">82</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">时间窗外；存在胰岛素用药</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P046-XML001"/>
+    <patient>
+      <id>SYN-P046</id>
+      <age>71</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-10</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>糖尿病前期</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>达格列净；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.3</observation>
+      <observation code="CREA" unit="umol/L">174</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病；时间窗外</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P047-XML001"/>
+    <patient>
+      <id>SYN-P047</id>
+      <age>46</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-08</visitDate>
+      <department>全科</department>
+    </encounter>
+    <problemList>高血压；冠状动脉粥样硬化性心脏病</problemList>
+    <pastHistory>既往明确冠心病史。</pastHistory>
+    <medicationStatement>阿卡波糖。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.7</observation>
+      <observation code="CREA" unit="umol/L">132</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病；性别非男性；存在冠心病相关诊断</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P048-XML001"/>
+    <patient>
+      <id>SYN-P048</id>
+      <age>82</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-19</visitDate>
+      <department>老年医学科</department>
+    </encounter>
+    <problemList>T2DM</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>门冬胰岛素。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8.8</observation>
+      <observation code="CREA" unit="umol/L">172</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">性别非男性；时间窗外；存在胰岛素用药</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P049-XML001"/>
+    <patient>
+      <id>SYN-P049</id>
+      <age>24</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-02</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>糖尿病前期</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>生活方式干预。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.4</observation>
+      <observation code="CREA" unit="umol/L">163</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病；年龄小于30</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P050-XML001"/>
+    <patient>
+      <id>SYN-P050</id>
+      <age>28</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-07</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>糖尿病</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8.2</observation>
+      <observation code="CREA" unit="umol/L">175</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">性别非男性；年龄小于30</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P051-XML001"/>
+    <patient>
+      <id>SYN-P051</id>
+      <age>30</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-24</visitDate>
+      <department>老年医学科</department>
+    </encounter>
+    <problemList>T2DM；心肌梗死后状态</problemList>
+    <pastHistory>既往明确冠心病史。</pastHistory>
+    <medicationStatement>二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">10</observation>
+      <observation code="CREA" unit="umol/L">169</observation>
+    </laboratory>
+    <procedure>PCI术后</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">存在冠心病相关诊断</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P052-XML001"/>
+    <patient>
+      <id>SYN-P052</id>
+      <age>71</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-21</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>高血压</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>阿卡波糖。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.7</observation>
+      <observation code="CREA" unit="umol/L">126</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P053-XML001"/>
+    <patient>
+      <id>SYN-P053</id>
+      <age>69</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-04</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>糖尿病</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>生活方式干预。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.1</observation>
+      <observation code="CREA" unit="umol/L">84</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">性别非男性</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P054-XML001"/>
+    <patient>
+      <id>SYN-P054</id>
+      <age>72</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-24</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>糖尿病</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>生活方式干预。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">6.5</observation>
+      <observation code="CREA" unit="umol/L">103</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">性别非男性</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P055-XML001"/>
+    <patient>
+      <id>SYN-P055</id>
+      <age>71</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-22</visitDate>
+      <department>老年医学科</department>
+    </encounter>
+    <problemList>高血压</problemList>
+    <pastHistory>无冠心病史。</pastHistory>
+    <medicationStatement>二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8.3</observation>
+      <observation code="CREA" unit="umol/L">95</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P056-XML001"/>
+    <patient>
+      <id>SYN-P056</id>
+      <age>35</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-02</visitDate>
+      <department>老年医学科</department>
+    </encounter>
+    <problemList>2型糖尿病</problemList>
+    <pastHistory>无冠心病史。</pastHistory>
+    <medicationStatement>达格列净；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">6.9</observation>
+      <observation code="CREA" unit="umol/L">61</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="included">满足主查询全部条件</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P057-XML001"/>
+    <patient>
+      <id>SYN-P057</id>
+      <age>79</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-23</visitDate>
+      <department>全科</department>
+    </encounter>
+    <problemList>糖尿病前期；心肌梗死后状态</problemList>
+    <pastHistory>既往明确冠心病史。</pastHistory>
+    <medicationStatement>门冬胰岛素。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8.5</observation>
+      <observation code="CREA" unit="umol/L">184</observation>
+    </laboratory>
+    <procedure>冠脉造影提示狭窄</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病；存在冠心病相关诊断；存在胰岛素用药</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P058-XML001"/>
+    <patient>
+      <id>SYN-P058</id>
+      <age>24</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-16</visitDate>
+      <department>全科</department>
+    </encounter>
+    <problemList>慢性胃炎</problemList>
+    <pastHistory>无冠心病史。</pastHistory>
+    <medicationStatement>生活方式干预。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">9.4</observation>
+      <observation code="CREA" unit="umol/L">64</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病；年龄小于30；时间窗外</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P059-XML001"/>
+    <patient>
+      <id>SYN-P059</id>
+      <age>24</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-02</visitDate>
+      <department>老年医学科</department>
+    </encounter>
+    <problemList>2型糖尿病；冠状动脉粥样硬化性心脏病</problemList>
+    <pastHistory>既往明确冠心病史。</pastHistory>
+    <medicationStatement>生活方式干预。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">9.5</observation>
+      <observation code="CREA" unit="umol/L">90</observation>
+    </laboratory>
+    <procedure>PCI术后</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">性别非男性；年龄小于30；时间窗外；存在冠心病相关诊断</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P060-XML001"/>
+    <patient>
+      <id>SYN-P060</id>
+      <age>33</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-06</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>慢性胃炎</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>生活方式干预。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.9</observation>
+      <observation code="CREA" unit="umol/L">184</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P061-XML001"/>
+    <patient>
+      <id>SYN-P061</id>
+      <age>75</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-27</visitDate>
+      <department>全科</department>
+    </encounter>
+    <problemList>T2DM</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>门冬胰岛素。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">9.6</observation>
+      <observation code="CREA" unit="umol/L">63</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">存在胰岛素用药</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P062-XML001"/>
+    <patient>
+      <id>SYN-P062</id>
+      <age>63</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-29</visitDate>
+      <department>肾内科</department>
+    </encounter>
+    <problemList>2型糖尿病</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>甘精胰岛素；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.4</observation>
+      <observation code="CREA" unit="umol/L">169</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">存在胰岛素用药</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P063-XML001"/>
+    <patient>
+      <id>SYN-P063</id>
+      <age>70</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-23</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>糖尿病</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">6.7</observation>
+      <observation code="CREA" unit="umol/L">108</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">性别非男性</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P064-XML001"/>
+    <patient>
+      <id>SYN-P064</id>
+      <age>71</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-30</visitDate>
+      <department>肾内科</department>
+    </encounter>
+    <problemList>慢性胃炎；冠心病</problemList>
+    <pastHistory>既往明确冠心病史。</pastHistory>
+    <medicationStatement>甘精胰岛素；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8.9</observation>
+      <observation code="CREA" unit="umol/L">189</observation>
+    </laboratory>
+    <procedure>PCI术后</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病；存在冠心病相关诊断；存在胰岛素用药</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P065-XML001"/>
+    <patient>
+      <id>SYN-P065</id>
+      <age>83</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-11</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>慢性胃炎</problemList>
+    <pastHistory>无冠心病史。</pastHistory>
+    <medicationStatement>达格列净；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">9.3</observation>
+      <observation code="CREA" unit="umol/L">151</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P066-XML001"/>
+    <patient>
+      <id>SYN-P066</id>
+      <age>50</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-28</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>T2DM</problemList>
+    <pastHistory>无冠心病史。</pastHistory>
+    <medicationStatement>达格列净；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">9.3</observation>
+      <observation code="CREA" unit="umol/L">74</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">性别非男性；时间窗外</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P067-XML001"/>
+    <patient>
+      <id>SYN-P067</id>
+      <age>61</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-04</visitDate>
+      <department>全科</department>
+    </encounter>
+    <problemList>糖尿病</problemList>
+    <pastHistory>无冠心病史。</pastHistory>
+    <medicationStatement>阿卡波糖。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">6.3</observation>
+      <observation code="CREA" unit="umol/L">68</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">性别非男性</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P068-XML001"/>
+    <patient>
+      <id>SYN-P068</id>
+      <age>52</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-17</visitDate>
+      <department>全科</department>
+    </encounter>
+    <problemList>糖尿病</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8.2</observation>
+      <observation code="CREA" unit="umol/L">156</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="included">满足主查询全部条件</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P069-XML001"/>
+    <patient>
+      <id>SYN-P069</id>
+      <age>41</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-24</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>糖尿病</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>达格列净；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">6</observation>
+      <observation code="CREA" unit="umol/L">158</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="included">满足主查询全部条件</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P070-XML001"/>
+    <patient>
+      <id>SYN-P070</id>
+      <age>70</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-19</visitDate>
+      <department>肾内科</department>
+    </encounter>
+    <problemList>高血压</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">9.1</observation>
+      <observation code="CREA" unit="umol/L">123</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病；时间窗外</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P071-XML001"/>
+    <patient>
+      <id>SYN-P071</id>
+      <age>50</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-22</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>糖尿病；冠心病</problemList>
+    <pastHistory>既往明确冠心病史。</pastHistory>
+    <medicationStatement>生活方式干预。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8.8</observation>
+      <observation code="CREA" unit="umol/L">90</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">性别非男性；时间窗外；存在冠心病相关诊断</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P072-XML001"/>
+    <patient>
+      <id>SYN-P072</id>
+      <age>25</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-14</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>糖尿病</problemList>
+    <pastHistory>无冠心病史。</pastHistory>
+    <medicationStatement>达格列净；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.7</observation>
+      <observation code="CREA" unit="umol/L">172</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">性别非男性；年龄小于30</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P073-XML001"/>
+    <patient>
+      <id>SYN-P073</id>
+      <age>31</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-27</visitDate>
+      <department>肾内科</department>
+    </encounter>
+    <problemList>慢性胃炎</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>达格列净；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">7.5</observation>
+      <observation code="CREA" unit="umol/L">119</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病；性别非男性</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P074-XML001"/>
+    <patient>
+      <id>SYN-P074</id>
+      <age>28</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-09</visitDate>
+      <department>全科</department>
+    </encounter>
+    <problemList>2型糖尿病</problemList>
+    <pastHistory>否认冠心病史。</pastHistory>
+    <medicationStatement>阿卡波糖。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8.1</observation>
+      <observation code="CREA" unit="umol/L">138</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">性别非男性；年龄小于30；时间窗外</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P075-XML001"/>
+    <patient>
+      <id>SYN-P075</id>
+      <age>75</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-05</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>2型糖尿病</problemList>
+    <pastHistory>无冠心病史。</pastHistory>
+    <medicationStatement>insulin lispro; metformin.</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">9.2</observation>
+      <observation code="CREA" unit="umol/L">109</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">性别非男性；存在胰岛素用药</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P076-XML001"/>
+    <patient>
+      <id>SYN-P076</id>
+      <age>34</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-19</visitDate>
+      <department>全科</department>
+    </encounter>
+    <problemList>糖尿病前期；冠状动脉粥样硬化性心脏病</problemList>
+    <pastHistory>既往明确冠心病史。</pastHistory>
+    <medicationStatement>生活方式干预。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">8.4</observation>
+      <observation code="CREA" unit="umol/L">124</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病；时间窗外；存在冠心病相关诊断</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P077-XML001"/>
+    <patient>
+      <id>SYN-P077</id>
+      <age>62</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-26</visitDate>
+      <department>内分泌科</department>
+    </encounter>
+    <problemList>糖尿病</problemList>
+    <pastHistory>无冠心病史。</pastHistory>
+    <medicationStatement>二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">6.8</observation>
+      <observation code="CREA" unit="umol/L">85</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">性别非男性；时间窗外</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P078-XML001"/>
+    <patient>
+      <id>SYN-P078</id>
+      <age>85</age>
+      <gender>男</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-04</visitDate>
+      <department>心内科</department>
+    </encounter>
+    <problemList>慢性胃炎</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>阿卡波糖。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">9.8</observation>
+      <observation code="CREA" unit="umol/L">86</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P079-XML001"/>
+    <patient>
+      <id>SYN-P079</id>
+      <age>60</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-06-10</visitDate>
+      <department>全科</department>
+    </encounter>
+    <problemList>糖尿病前期；冠状动脉粥样硬化性心脏病</problemList>
+    <pastHistory>既往明确冠心病史。</pastHistory>
+    <medicationStatement>达格列净；二甲双胍。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">6.4</observation>
+      <observation code="CREA" unit="umol/L">95</observation>
+    </laboratory>
+    <procedure>冠脉造影提示狭窄</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病；性别非男性；存在冠心病相关诊断</expected>
+  </ClinicalDocument>
+  <ClinicalDocument>
+    <id root="synthetic" extension="SYN-P080-XML001"/>
+    <patient>
+      <id>SYN-P080</id>
+      <age>84</age>
+      <gender>女</gender>
+    </patient>
+    <encounter>
+      <visitDate>2026-05-13</visitDate>
+      <department>老年医学科</department>
+    </encounter>
+    <problemList>糖尿病前期</problemList>
+    <pastHistory>未见冠心病证据。</pastHistory>
+    <medicationStatement>门冬胰岛素。</medicationStatement>
+    <laboratory>
+      <observation code="HbA1c" unit="%">9.6</observation>
+      <observation code="CREA" unit="umol/L">116</observation>
+    </laboratory>
+    <procedure>无</procedure>
+    <narrative>合成患者记录，用于纳排检索演示。</narrative>
+    <expected case="CASE-01" label="excluded">非明确糖尿病；性别非男性；时间窗外；存在胰岛素用药</expected>
+  </ClinicalDocument>
+</SyntheticClinicalBundle>

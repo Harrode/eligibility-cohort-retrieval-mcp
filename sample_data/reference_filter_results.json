@@ -1,0 +1,419 @@
+{
+  "query": "最近一个月糖尿病的男性患者年纪在30岁以上的没有冠心病且没有使用过胰岛素的患者",
+  "date_basis": {
+    "today": "2026-07-02",
+    "cutoff": "2026-06-02"
+  },
+  "counts": {
+    "included": 16,
+    "excluded": 61,
+    "needs_review": 3
+  },
+  "included": [
+    {
+      "patient_id": "SYN-P001",
+      "reason": "满足主查询全部条件",
+      "expected_label": "included"
+    },
+    {
+      "patient_id": "SYN-P009",
+      "reason": "满足主查询全部条件",
+      "expected_label": "included"
+    },
+    {
+      "patient_id": "SYN-P010",
+      "reason": "满足主查询全部条件",
+      "expected_label": "included"
+    },
+    {
+      "patient_id": "SYN-P012",
+      "reason": "满足主查询全部条件",
+      "expected_label": "included"
+    },
+    {
+      "patient_id": "SYN-P013",
+      "reason": "满足主查询全部条件",
+      "expected_label": "included"
+    },
+    {
+      "patient_id": "SYN-P014",
+      "reason": "满足主查询全部条件",
+      "expected_label": "included"
+    },
+    {
+      "patient_id": "SYN-P015",
+      "reason": "满足主查询全部条件",
+      "expected_label": "included"
+    },
+    {
+      "patient_id": "SYN-P019",
+      "reason": "满足主查询全部条件",
+      "expected_label": "included"
+    },
+    {
+      "patient_id": "SYN-P021",
+      "reason": "满足主查询全部条件",
+      "expected_label": "included"
+    },
+    {
+      "patient_id": "SYN-P025",
+      "reason": "满足主查询全部条件",
+      "expected_label": "included"
+    },
+    {
+      "patient_id": "SYN-P026",
+      "reason": "满足主查询全部条件",
+      "expected_label": "included"
+    },
+    {
+      "patient_id": "SYN-P032",
+      "reason": "满足主查询全部条件",
+      "expected_label": "included"
+    },
+    {
+      "patient_id": "SYN-P043",
+      "reason": "满足主查询全部条件",
+      "expected_label": "included"
+    },
+    {
+      "patient_id": "SYN-P056",
+      "reason": "满足主查询全部条件",
+      "expected_label": "included"
+    },
+    {
+      "patient_id": "SYN-P068",
+      "reason": "满足主查询全部条件",
+      "expected_label": "included"
+    },
+    {
+      "patient_id": "SYN-P069",
+      "reason": "满足主查询全部条件",
+      "expected_label": "included"
+    }
+  ],
+  "excluded": [
+    {
+      "patient_id": "SYN-P002",
+      "reason": "存在冠心病/心肌梗死/CAD",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P003",
+      "reason": "存在胰岛素/insulin用药",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P004",
+      "reason": "年龄小于30；存在胰岛素/insulin用药",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P005",
+      "reason": "性别非男性",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P006",
+      "reason": "时间窗外",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P008",
+      "reason": "存在胰岛素/insulin用药",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P011",
+      "reason": "非明确糖尿病",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P016",
+      "reason": "存在冠心病/心肌梗死/CAD",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P018",
+      "reason": "存在胰岛素/insulin用药",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P022",
+      "reason": "时间窗外；存在胰岛素/insulin用药",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P023",
+      "reason": "非明确糖尿病；性别非男性；存在冠心病/心肌梗死/CAD",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P024",
+      "reason": "性别非男性；年龄小于30",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P027",
+      "reason": "非明确糖尿病",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P028",
+      "reason": "非明确糖尿病；性别非男性",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P029",
+      "reason": "非明确糖尿病；性别非男性；年龄小于30；时间窗外",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P030",
+      "reason": "年龄小于30；时间窗外",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P031",
+      "reason": "性别非男性",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P033",
+      "reason": "年龄小于30",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P034",
+      "reason": "非明确糖尿病",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P035",
+      "reason": "非明确糖尿病；时间窗外",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P036",
+      "reason": "性别非男性",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P037",
+      "reason": "时间窗外；存在胰岛素/insulin用药",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P038",
+      "reason": "非明确糖尿病；时间窗外",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P039",
+      "reason": "非明确糖尿病；年龄小于30；时间窗外",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P040",
+      "reason": "性别非男性",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P041",
+      "reason": "时间窗外",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P042",
+      "reason": "非明确糖尿病；性别非男性",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P044",
+      "reason": "非明确糖尿病",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P045",
+      "reason": "时间窗外；存在胰岛素/insulin用药",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P046",
+      "reason": "非明确糖尿病；时间窗外",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P047",
+      "reason": "非明确糖尿病；性别非男性；存在冠心病/心肌梗死/CAD",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P048",
+      "reason": "性别非男性；时间窗外；存在胰岛素/insulin用药",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P049",
+      "reason": "非明确糖尿病；年龄小于30",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P050",
+      "reason": "性别非男性；年龄小于30",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P051",
+      "reason": "存在冠心病/心肌梗死/CAD",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P052",
+      "reason": "非明确糖尿病",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P053",
+      "reason": "性别非男性",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P054",
+      "reason": "性别非男性",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P055",
+      "reason": "非明确糖尿病",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P057",
+      "reason": "非明确糖尿病；存在冠心病/心肌梗死/CAD；存在胰岛素/insulin用药",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P058",
+      "reason": "非明确糖尿病；年龄小于30；时间窗外",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P059",
+      "reason": "性别非男性；年龄小于30；时间窗外；存在冠心病/心肌梗死/CAD",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P060",
+      "reason": "非明确糖尿病",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P061",
+      "reason": "存在胰岛素/insulin用药",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P062",
+      "reason": "存在胰岛素/insulin用药",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P063",
+      "reason": "性别非男性",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P064",
+      "reason": "非明确糖尿病；存在冠心病/心肌梗死/CAD；存在胰岛素/insulin用药",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P065",
+      "reason": "非明确糖尿病",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P066",
+      "reason": "性别非男性；时间窗外",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P067",
+      "reason": "性别非男性",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P070",
+      "reason": "非明确糖尿病；时间窗外",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P071",
+      "reason": "性别非男性；时间窗外；存在冠心病/心肌梗死/CAD",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P072",
+      "reason": "性别非男性；年龄小于30",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P073",
+      "reason": "非明确糖尿病；性别非男性",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P074",
+      "reason": "性别非男性；年龄小于30；时间窗外",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P075",
+      "reason": "性别非男性；存在胰岛素/insulin用药",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P076",
+      "reason": "非明确糖尿病；时间窗外；存在冠心病/心肌梗死/CAD",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P077",
+      "reason": "性别非男性；时间窗外",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P078",
+      "reason": "非明确糖尿病",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P079",
+      "reason": "非明确糖尿病；性别非男性；存在冠心病/心肌梗死/CAD",
+      "expected_label": "excluded"
+    },
+    {
+      "patient_id": "SYN-P080",
+      "reason": "非明确糖尿病；性别非男性；时间窗外；存在胰岛素/insulin用药",
+      "expected_label": "excluded"
+    }
+  ],
+  "needs_review": [
+    {
+      "patient_id": "SYN-P007",
+      "reason": "冠心病疑似/待排表达",
+      "expected_label": "needs_review"
+    },
+    {
+      "patient_id": "SYN-P017",
+      "reason": "用药字段缺失",
+      "expected_label": "needs_review"
+    },
+    {
+      "patient_id": "SYN-P020",
+      "reason": "冠心病疑似/待排表达",
+      "expected_label": "needs_review"
+    }
+  ],
+  "label_mismatches": []
+}

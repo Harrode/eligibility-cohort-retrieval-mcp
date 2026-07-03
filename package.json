@@ -1,0 +1,17 @@
+{
+  "name": "eligibility-cohort-retrieval-mcp",
+  "version": "1.1.0",
+  "description": "Synthetic multi-source medical eligibility cohort retrieval MCP server with an 8-case validation matrix.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs",
+    "smoke": "node test/smoke-test.mjs",
+    "test": "node test/smoke-test.mjs",
+    "privacy-check": "node scripts/verify-no-real-patient-data.mjs",
+    "validate": "npm run privacy-check && npm test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
